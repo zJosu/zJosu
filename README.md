@@ -15,7 +15,11 @@ Python is my go-to language for everything from training models to building APIs
   My work spans simulation, optimization and predictive maintenance, where I’m evaluating time series foundation models against models trained for specific tasks.
 
   *The source code for my work at IKERLAN is confidential and isn't published here.*
-- **[clipper](https://github.com/zJosu/clipper)**: turns long horizontal videos into vertical clips. It transcribes, picks the best moments with an explainable 0-100 score from an LLM, follows the speaker in a 9:16 crop and exports subtitled MP4s. FastAPI, Next.js, Whisper, Ollama.
+- **[Clipper](https://github.com/zJosu/clipper)** is a local-first video editor that turns long recordings into captioned vertical clips. [Watch the demo](https://github.com/zJosu/clipper/blob/main/docs/demo.webp)
+
+  I built a **FastAPI** pipeline that transcribes speech with **Whisper** and uses a local LLM via **Ollama** to identify highlights in the transcript. It combines the model’s suggestions with scene changes, face detections and audio cues to rank clips and explain each score. Users can review the suggestions in a Next.js editor before exporting with FFmpeg.
+
+  Speaker diarization and face tracking keep the active speaker in frame as the conversation shifts. If the LLM is unavailable, Clipper can still use vocal emphasis to time on-screen graphics.
 - **[world-cup-pool](https://github.com/zJosu/world-cup-pool)**: prediction game for the 2026 World Cup among friends. Automatic scoring written as pure, tested functions, leaderboard and admin panel. Next.js, TypeScript, Supabase, Vitest.
 - **[rl-optuna-benchmark](https://github.com/zJosu/rl-optuna-benchmark)**: does tuning PPO with Optuna beat Stable-Baselines3 defaults on FlappyBird? A small, honest benchmark with bootstrap CIs, Mann-Whitney tests and MLflow tracking. The README reports the limitations.
 - **[pump-station-modeling-tool](https://github.com/zJosu/pump-station-modeling-tool)**: desktop app from my engineering thesis to model pumping stations and check cavitation (NPSH) as pipes, pumps and valves change. Python, CustomTkinter, Matplotlib.
