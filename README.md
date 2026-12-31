@@ -8,13 +8,13 @@ Python is my go-to language for everything from training models to building APIs
 
 ## Projects
 
-- **DANTE** (*Digital twin for ANalytics and real-Time Engineering*) is an industrial IoT platform developed at IKERLAN. Engineers can build a digital twin of an entire plant, from individual machines and production lines to the products they make and the schedules they follow. DANTE connects that model to live sensor data so teams can define their own performance metrics and track them in real time.
+- **[DANTE](https://github.com/zJosu/DANTE)** (*Digital twin for ANalytics and real-Time Engineering*) is an industrial IoT platform developed at IKERLAN. Engineers can build a digital twin of an entire plant, from individual machines and production lines to the products they make and the schedules they follow. DANTE connects that model to live sensor data so teams can define their own performance metrics and track them in real time.
 
   **What happens if the product mix changes?** Teams can simulate alternative production plans, use multi-objective optimization to find promising schedules and compare the trade-offs before changing anything on the factory floor.
 
   My work spans simulation, optimization and predictive maintenance, where I’m evaluating time series foundation models against models trained for specific tasks.
 
-  Architecture and description: [zJosu/DANTE](https://github.com/zJosu/DANTE). *The source code for my work at IKERLAN is confidential and isn't published here.*
+  *The source code for my work at IKERLAN is confidential and isn't published here.*
 
 - **[Clipper](https://github.com/zJosu/clipper)** is a local-first video editor that turns long recordings into captioned vertical clips. [Watch the demo](https://github.com/zJosu/clipper/blob/main/docs/demo.webp)
 
