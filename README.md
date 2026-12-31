@@ -16,7 +16,7 @@ Python is my go-to language for everything from training models to building APIs
 
   *The source code for my work at IKERLAN is confidential and isn't published here.*
 
-- **[Clipper](https://github.com/zJosu/clipper)** is a local-first video editor that turns long recordings into captioned vertical clips. [Watch the demo](https://github.com/zJosu/clipper/blob/main/docs/demo.webp)
+- **[Clipper](https://github.com/zJosu/clipper)** is a local-first video editor that turns long recordings into captioned vertical clips. [Watch the demo](https://github.com/zJosu/clipper#readme)
 
   I built a **FastAPI** pipeline that transcribes speech with **Whisper** and uses a local LLM via **Ollama** to identify highlights in the transcript. It combines the model’s suggestions with scene changes, face detections and audio cues to rank clips and explain each score. Users can review the suggestions in a Next.js editor before exporting with FFmpeg.
 
