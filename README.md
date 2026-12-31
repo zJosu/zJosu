@@ -15,6 +15,8 @@ Python is my go-to language for everything from training models to building APIs
   My work spans simulation, optimization and predictive maintenance, where I’m evaluating time series foundation models against models trained for specific tasks.
 
   *The source code for my work at IKERLAN is confidential and isn't published here.*
+
+  <p align="center"><img src="docs/dante-architecture.png" alt="DANTE architecture: plant data enters through an MQTT broker and Apache NiFi, a Docker Compose stack runs the web frontend, the backend and PostgreSQL, Keycloak handles authentication, and a predictive-maintenance service runs time series foundation models with LoRA adapters" width="720"></p>
 - **[Clipper](https://github.com/zJosu/clipper)** is a local-first video editor that turns long recordings into captioned vertical clips. [Watch the demo](https://github.com/zJosu/clipper/blob/main/docs/demo.webp)
 
   I built a **FastAPI** pipeline that transcribes speech with **Whisper** and uses a local LLM via **Ollama** to identify highlights in the transcript. It combines the model’s suggestions with scene changes, face detections and audio cues to rank clips and explain each score. Users can review the suggestions in a Next.js editor before exporting with FFmpeg.
