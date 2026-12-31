@@ -24,6 +24,7 @@ Python is my go-to language for everything from training models to building APIs
   Speaker diarization and face tracking keep the active speaker in frame as the conversation shifts. If the LLM is unavailable, Clipper can still use vocal emphasis to time on-screen graphics.
 - **[world-cup-pool](https://github.com/zJosu/world-cup-pool)**: prediction game for the 2026 World Cup among friends. Automatic scoring written as pure, tested functions, leaderboard and admin panel. Next.js, TypeScript, Supabase, Vitest.
 - **[rl-optuna-benchmark](https://github.com/zJosu/rl-optuna-benchmark)**: does tuning PPO with Optuna beat Stable-Baselines3 defaults on FlappyBird? A small, honest benchmark with bootstrap CIs, Mann-Whitney tests and MLflow tracking. The README reports the limitations.
+- **[explainable-deepfake-detection](https://github.com/zJosu/explainable-deepfake-detection)**: adapts M2F2-Det (CVPR 2025, credited to its authors) to detect and explain AI-generated faces. It diagnoses why the released model labels diffusion faces as real, retrains on them and adds Grad-CAM; the README states that the 100 % validation score likely reflects overfitting. PyTorch, CLIP, Colab. A Machine Learning II project, in a team of two.
 - **[pump-station-modeling-tool](https://github.com/zJosu/pump-station-modeling-tool)**: desktop app from my engineering thesis to model pumping stations and check cavitation (NPSH) as pipes, pumps and valves change. Python, CustomTkinter, Matplotlib.
 
 ## Contact
