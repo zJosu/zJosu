@@ -1,6 +1,10 @@
 # Hi, I'm Josu
 
-I build applied machine learning systems and the software around them. I'm doing an MSc in Applied AI at Mondragon Unibertsitatea, with a background in engineering and Python.
+I build applied machine learning systems and the software around them.
+
+Python is my go-to language for everything from training models to building APIs. At work, I use it to forecast time series and build digital twins of industrial plants.
+
+**MSc in Applied AI** · Mondragon Unibertsitatea · Class of 2027
 
 ## Projects
 
