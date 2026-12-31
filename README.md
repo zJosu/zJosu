@@ -1,10 +1,12 @@
 # Hi, I'm Josu
 
-I build applied machine learning systems and the software around them.
+I build machine learning systems and the software around them. Python is my main language, from training models to building APIs.
 
-Python is my go-to language for everything from training models to building APIs.
+**[MSc in Applied AI](https://www.mondragon.edu/en/master-degree-applied-artificial-intelligence)** · Mondragon Unibertsitatea · Class of 2027<br>
+Official on-site degree (90 ECTS), in a dual programme with industry.
 
-**MSc in Applied AI** · Mondragon Unibertsitatea · Class of 2027
+**AI engineering and software development** · [IKERLAN](https://www.ikerlan.es) · Since October 2025<br>
+I design and build DANTE, a digital twin platform for manufacturing: live data, simulation, optimisation and predictive maintenance.
 
 ## Projects
 
