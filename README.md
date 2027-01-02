@@ -35,7 +35,7 @@ I design and build DANTE, a digital twin platform for manufacturing: live data, 
 
 - **[Hybrid Microgrid Optimization](https://github.com/zJosu/hybrid-microgrid-optimization)** is a team project that combines energy forecasting and agent negotiation to manage a simulated microgrid. The demo shows how changing solar irradiance affects predicted power output, with SHAP values explaining the prediction. [Watch the demo](https://github.com/user-attachments/assets/f17e1e7e-52d9-4f47-98e5-a801680e41f7) · [Research poster](https://github.com/user-attachments/files/37101504/POSTER_Reto04_Grupo04.pdf)
 
-- **[Reinforcement Learning (RL) on Flappy Bird](https://github.com/zJosu/RL-Flappy-Bird)** compares Optuna-tuned PPO against the Stable-Baselines3 defaults across 20 independent seeds per configuration. [Watch the demo](https://github.com/user-attachments/assets/98ba0057-ee5b-48f1-b062-b160307ea80a)
+- **[Reinforcement Learning (RL) on Flappy Bird](https://github.com/zJosu/RL-Flappy-Bird)** compares Optuna-tuned PPO against the Stable-Baselines3 defaults across 20 independent seeds per configuration. [Watch the demo](https://github.com/user-attachments/assets/b367be70-1929-4a6b-9d9d-6e1551c0e820)
 
 - **[Explainable Deepfake Detection](https://github.com/zJosu/explainable-deepfake-detection)** adapts M2F2-Det (CVPR 2025, credited to its authors) to detect and explain AI-generated faces. It diagnoses why the released model labels diffusion faces as real, retrains on them and adds Grad-CAM; the README states that the 100 % validation score likely reflects overfitting. PyTorch, CLIP, Colab. A Machine Learning II project, in a team of two. [Watch the demo](https://github.com/user-attachments/assets/1a7f36f0-02fb-4ee3-ab17-c6c9598e7b15)
 
